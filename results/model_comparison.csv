@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1 Score (%),Parameters,Size (KiB),Median Latency (ms)
+Teacher,94.5707,94.7939,94.5707,94.5410,186950,727.3086,0.0816
+Normal Student,93.5867,93.8198,93.5867,93.5600,18614,74.7109,0.0407
+Distilled Student,94.1975,94.4640,94.1975,94.1799,18614,74.7578,0.0407
+TinyML INT8,94.2314,94.4462,94.2314,94.2195,18614,21.9141,0.0682
