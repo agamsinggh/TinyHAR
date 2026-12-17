@@ -1,6 +1,6 @@
 # TinyHAR — Efficient Human Activity Recognition
 
-A software-only B.Tech team project investigating model compression through **knowledge distillation** and **full INT8 post-training quantisation**.
+B.Tech minor project investigating model compression through **knowledge distillation** and **full INT8 post-training quantisation**.
 
 ## Highlights
 
@@ -59,7 +59,3 @@ This project uses precomputed sensor features, not live signals. It demonstrates
 - [UCI HAR dataset (DOI: 10.24432/C54S4K)](https://doi.org/10.24432/C54S4K)
 - [Hinton, Vinyals and Dean (2015), Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)
 - [Jacob et al. (2018), Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference](https://arxiv.org/abs/1712.05877)
-
-## Contributors
-
-Developed as a team B.Tech project.
